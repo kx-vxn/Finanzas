@@ -4,14 +4,14 @@
   "markets": [
     {
       "name": "Bitcoin",
-      "price": 47209,
-      "changePct": 1.4,
+      "price": 47460,
+      "changePct": -0.42,
       "currency": "USD"
     },
     {
       "name": "Ethereum",
-      "price": 1438.39,
-      "changePct": 0.4,
+      "price": 1434.48,
+      "changePct": -1.11,
       "currency": "USD"
     }
   ]
