@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-12",
-  "midRate": 19.8831,
+  "updated": "2026-12-13",
+  "midRate": 19.8545,
   "source": "estimado",
   "providers": [
     {
       "name": "Wise",
       "color": "#9FE870",
       "fee": 6.5,
-      "rate": 19.7837
+      "rate": 19.7553
     },
     {
       "name": "Remitly",
       "color": "#5B8DEF",
       "fee": 0,
-      "rate": 19.7041
+      "rate": 19.6758
     },
     {
       "name": "Xoom (PayPal)",
       "color": "#6BA8F2",
       "fee": 2.99,
-      "rate": 19.5252
+      "rate": 19.4971
     },
     {
       "name": "MoneyGram",
       "color": "#F2756B",
       "fee": 1.99,
-      "rate": 19.3661
+      "rate": 19.3383
     },
     {
       "name": "Western Union",
       "color": "#FFD200",
       "fee": 0,
-      "rate": 19.2667
+      "rate": 19.239
     }
   ]
 }
