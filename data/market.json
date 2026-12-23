@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "source": "stooq+coingecko",
   "markets": [
     {
       "name": "Bitcoin",
-      "price": 45088,
-      "changePct": 0.46,
+      "price": 47051,
+      "changePct": 4.25,
       "currency": "USD"
     },
     {
       "name": "Ethereum",
-      "price": 1462.03,
-      "changePct": -1.07,
+      "price": 1514.66,
+      "changePct": 3.43,
       "currency": "USD"
     }
   ]
