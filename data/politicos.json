@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "yahoo+curated",
   "tickers": [
     {
       "ticker": "DJT",
       "name": "Trump Media & Technology",
       "tag": "Empresa fundada por Donald Trump",
-      "price": 1.63,
-      "change1d": -11.2,
-      "ret1m": -60.4,
-      "ret1y": -87.7,
-      "val1k1m": 396,
-      "val1k1y": 123,
+      "price": 1.7,
+      "change1d": 4.37,
+      "ret1m": -64.1,
+      "ret1y": -87.2,
+      "val1k1m": 359,
+      "val1k1y": 128,
       "annualVol": 77,
-      "projLow": 1.11,
-      "projHigh": 2.39,
+      "projLow": 1.15,
+      "projHigh": 2.49,
       "sparkline": [
         13.24,
         13.62,
@@ -79,22 +79,22 @@
         2.93,
         2.7,
         1.88,
-        1.63
+        1.7
       ]
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
       "tag": "Compras reportadas por Nancy Pelosi (calls de NVDA)",
-      "price": 136.67,
-      "change1d": -2.46,
-      "ret1m": -10.4,
-      "ret1y": -26.7,
-      "val1k1m": 896,
-      "val1k1y": 733,
+      "price": 134.47,
+      "change1d": -1.61,
+      "ret1m": -14.2,
+      "ret1y": -27.9,
+      "val1k1m": 858,
+      "val1k1y": 721,
       "annualVol": 53,
-      "projLow": 104.79,
-      "projHigh": 178.25,
+      "projLow": 103.14,
+      "projHigh": 175.3,
       "sparkline": [
         186.5,
         189.11,
@@ -159,22 +159,22 @@
         119.22,
         141.44,
         141.85,
-        136.67
+        134.47
       ]
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet (Google)",
       "tag": "Paul Pelosi y otros congresistas reportados",
-      "price": 282.05,
-      "change1d": -1.23,
-      "ret1m": -4.4,
-      "ret1y": -9.9,
-      "val1k1m": 956,
-      "val1k1y": 901,
+      "price": 279.15,
+      "change1d": -1.03,
+      "ret1m": -6.9,
+      "ret1y": -10.8,
+      "val1k1m": 931,
+      "val1k1y": 892,
       "annualVol": 35,
-      "projLow": 236.64,
-      "projHigh": 336.18,
+      "projLow": 234.27,
+      "projHigh": 332.63,
       "sparkline": [
         313,
         321.98,
@@ -239,22 +239,22 @@
         262.57,
         290.16,
         290.16,
-        282.05
+        279.15
       ]
     },
     {
       "ticker": "AAPL",
       "name": "Apple",
       "tag": "Operada por varios congresistas (Pelosi, Tuberville)",
-      "price": 339.98,
-      "change1d": -1,
-      "ret1m": -4,
-      "ret1y": 25.1,
-      "val1k1m": 960,
-      "val1k1y": 1251,
+      "price": 336.74,
+      "change1d": -0.95,
+      "ret1m": -4.1,
+      "ret1y": 23.9,
+      "val1k1m": 959,
+      "val1k1y": 1239,
       "annualVol": 25,
-      "projLow": 299.31,
-      "projHigh": 386.18,
+      "projLow": 296.5,
+      "projHigh": 382.45,
       "sparkline": [
         271.86,
         260.33,
@@ -319,22 +319,22 @@
         327.68,
         342.01,
         343.76,
-        339.98
+        336.74
       ]
     },
     {
       "ticker": "TSLA",
       "name": "Tesla",
       "tag": "Tommy Tuberville y otros senadores la han operado",
-      "price": 387.54,
-      "change1d": 0.86,
-      "ret1m": -6.3,
-      "ret1y": -13.8,
-      "val1k1m": 937,
-      "val1k1y": 862,
+      "price": 386.21,
+      "change1d": -0.34,
+      "ret1m": -9,
+      "ret1y": -14.1,
+      "val1k1m": 910,
+      "val1k1y": 859,
       "annualVol": 49,
-      "projLow": 303.8,
-      "projHigh": 494.37,
+      "projLow": 302.9,
+      "projHigh": 492.43,
       "sparkline": [
         449.72,
         431.41,
@@ -399,22 +399,22 @@
         366.18,
         391.54,
         385.83,
-        387.54
+        386.21
       ]
     },
     {
       "ticker": "PLTR",
       "name": "Palantir",
       "tag": "Contratos con el gobierno; operada por varios",
-      "price": 212.92,
-      "change1d": 2.11,
-      "ret1m": 26.4,
-      "ret1y": 19.8,
-      "val1k1m": 1264,
-      "val1k1y": 1198,
+      "price": 209.3,
+      "change1d": -1.7,
+      "ret1m": 15.9,
+      "ret1y": 17.7,
+      "val1k1m": 1159,
+      "val1k1y": 1177,
       "annualVol": 60,
-      "projLow": 157.66,
-      "projHigh": 287.55,
+      "projLow": 155.05,
+      "projHigh": 282.53,
       "sparkline": [
         177.75,
         181.68,
@@ -479,22 +479,22 @@
         177.96,
         207.04,
         206.82,
-        212.92
+        209.3
       ]
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft",
       "tag": "Reportada por Pelosi y otros senadores",
-      "price": 462.17,
-      "change1d": 0.07,
-      "ret1m": -5.1,
-      "ret1y": -4.4,
-      "val1k1m": 949,
-      "val1k1y": 956,
+      "price": 455.54,
+      "change1d": -1.43,
+      "ret1m": -4.2,
+      "ret1y": -5.8,
+      "val1k1m": 958,
+      "val1k1y": 942,
       "annualVol": 35,
-      "projLow": 388.16,
-      "projHigh": 550.29,
+      "projLow": 382.67,
+      "projHigh": 542.29,
       "sparkline": [
         483.62,
         483.47,
@@ -559,22 +559,22 @@
         422.28,
         458.76,
         463.73,
-        462.17
+        455.54
       ]
     },
     {
       "ticker": "AMZN",
       "name": "Amazon",
       "tag": "Operada por varios congresistas",
-      "price": 271.84,
-      "change1d": -0.78,
-      "ret1m": 5.1,
-      "ret1y": 17.8,
-      "val1k1m": 1051,
-      "val1k1y": 1178,
-      "annualVol": 35,
-      "projLow": 228.72,
-      "projHigh": 323.09,
+      "price": 268.99,
+      "change1d": -1.05,
+      "ret1m": 2.5,
+      "ret1y": 16.5,
+      "val1k1m": 1025,
+      "val1k1y": 1165,
+      "annualVol": 34,
+      "projLow": 226.38,
+      "projHigh": 319.62,
       "sparkline": [
         230.82,
         241.56,
@@ -639,7 +639,7 @@
         250.87,
         269.62,
         274.04,
-        271.84
+        268.99
       ]
     }
   ]
